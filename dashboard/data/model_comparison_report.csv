@@ -1,0 +1,5 @@
+﻿Model,R2 Score,MAE,RMSE
+Member 1 - Baseline Gradient Boosting,0.9018,2514.88,4247.1
+Member 2 - Advanced Tuned Gradient Boosting,0.9037,2466.29,4206.28
+Member 2 - Ultimate Gradient Boosting,0.9037,2471.85,4207.46
+Member 2 - Ultra Feature-Engineered Gradient Boosting,0.9058,2382.37,4160.52
