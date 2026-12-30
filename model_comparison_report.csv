@@ -1,0 +1,3 @@
+Model,R2 Score,MAE,RMSE
+Baseline Gradient Boosting,0.9018,2514.88,4247.1
+Advanced Tuned Gradient Boosting,0.9037,2466.29,4206.28
