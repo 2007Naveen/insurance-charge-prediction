@@ -1,0 +1,17 @@
+{
+    "algorithm": "GradientBoostingRegressor",
+    "r2_score": 0.9036620546645746,
+    "r2_percentage": 90.36620546645746,
+    "mae": 2471.8487578579616,
+    "rmse": 4207.455484333061,
+    "best_params": {
+        "learning_rate": 0.009343456169049082,
+        "loss": "squared_error",
+        "max_depth": 3,
+        "max_features": null,
+        "min_samples_leaf": 7,
+        "min_samples_split": 11,
+        "n_estimators": 472,
+        "subsample": 0.8
+    }
+}
